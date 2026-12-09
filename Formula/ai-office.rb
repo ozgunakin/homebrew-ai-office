@@ -1,10 +1,10 @@
 # Homebrew formula for AI Office. Template: the release workflow (.github/workflows/release.yml) fills in
-# 0.4.10 and bf032df7ca80e6ec6798eca86262d0adc23049894c54c8d5f0a4f8dd0c7fd1df on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
+# 0.4.11 and 16648de47daec52a802ed84f9851da71c13899be9f6913cfb2fd01db5219de67 on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
 class AiOffice < Formula
   desc "One control surface for your AI work: Claude, ChatGPT, Gemini and Kimi sessions in one place"
   homepage "https://github.com/ozgunakin/ai-office-releases"
-  url "https://github.com/ozgunakin/ai-office-releases/releases/download/v0.4.10/ai-office-0.4.10.tar.gz"
-  sha256 "bf032df7ca80e6ec6798eca86262d0adc23049894c54c8d5f0a4f8dd0c7fd1df"
+  url "https://github.com/ozgunakin/ai-office-releases/releases/download/v0.4.11/ai-office-0.4.11.tar.gz"
+  sha256 "16648de47daec52a802ed84f9851da71c13899be9f6913cfb2fd01db5219de67"
   license :cannot_represent
 
   depends_on :macos
@@ -30,10 +30,14 @@ class AiOffice < Formula
     <<~EOS
       Start AI Office (it also starts with your Mac from then on):
         ai-office start
-      Then open http://localhost:4320 and sign in with the key printed by:
-        ai-office token
+      Then open http://localhost:4320 (on this Mac no key is needed):
+        ai-office open
+      Check what is missing:
+        ai-office doctor
       Update later with:
         ai-office update
+      Setup guide, also for AI assistants:
+        https://github.com/ozgunakin/homebrew-ai-office#readme
       Your data stays in ~/.ai-office, also after brew uninstall.
     EOS
   end
