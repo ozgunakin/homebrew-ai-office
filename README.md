@@ -2,9 +2,9 @@
 
 **One control surface for your AI work.** AI Office runs Claude, ChatGPT (Codex), Gemini and Kimi sessions side by side, across several accounts, from your Mac or your phone. Projects, memory, previews and background jobs live in one place, on your own machine.
 
-<a href="https://github.com/ozgunakin/ai-office-releases#what-you-get"><img src="https://raw.githubusercontent.com/ozgunakin/ai-office-releases/main/images/hero.jpg" alt="AI Office on a Mac and a phone" width="900"></a>
+<a href="https://github.com/ozgunakin/ai-office#what-you-get"><img src="https://raw.githubusercontent.com/ozgunakin/ai-office/main/docs/images/hero.jpg" alt="AI Office on a Mac and a phone" width="900"></a>
 
-More screenshots and features: [ai-office-releases](https://github.com/ozgunakin/ai-office-releases#what-you-get).
+More screenshots and features: [ozgunakin/ai-office](https://github.com/ozgunakin/ai-office#what-you-get).
 
 ```bash
 brew install ozgunakin/ai-office/ai-office
@@ -13,7 +13,7 @@ ai-office start
 
 Then open [http://localhost:4320](http://localhost:4320). On your Mac no key is needed.
 
-This repository only holds the Homebrew formula and is updated automatically on every release. Release notes, questions and bug reports: [ozgunakin/ai-office-releases](https://github.com/ozgunakin/ai-office-releases).
+This repository only holds the Homebrew formula and is updated automatically on every release. Source code, release notes, questions and bug reports: [ozgunakin/ai-office](https://github.com/ozgunakin/ai-office) (open source, Apache 2.0).
 
 > **Setting up with an AI assistant?** Give Claude Code, Codex or a similar tool this link and say:
 > *"Install AI Office on this Mac by following the setup guide in this README."*
@@ -23,7 +23,7 @@ This repository only holds the Homebrew formula and is updated automatically on 
 
 - **All your AI sessions in one app.** Claude (subscription through Claude Code, or an API key), ChatGPT (subscription through Codex), Gemini and Kimi. Several accounts per provider, with usage limits on one screen.
 - **Home:** the sessions that need you (approve or deny right on the card), the ones running now, new replies and your projects.
-- **War Room:** a live queue of what waits for you, every session with search and filters, and a page for each project with its sessions, plan, skills, files and artifacts.
+- **Workspace:** your projects, every session with search and filters (what needs you on top) and the archive, with a page for each project: its sessions, plan, skills, files and artifacts.
 - **From your phone:** approve Claude Code actions, read replies and start sessions from your phone over [Tailscale](https://tailscale.com). Nothing is opened to the internet.
 - **Sessions from anywhere:** Claude Code and Codex sessions you started in Terminal, VS Code or the desktop apps show up too, sorted into projects. Continue any session in Terminal and back.
 - **Memory:** see what your assistants keep in their own files (`CLAUDE.md`, `AGENTS.md`, Claude Code's memory) per project. *Shared memory* lets Claude Code and Codex search your earlier work from any folder. *Memory Graph* maps your work into areas, systems, decisions and open items.
@@ -141,4 +141,4 @@ Run `ai-office uninstall` first: it also removes shared memory from Claude Code 
 
 ## Usage statistics
 
-AI Office sends simple anonymous usage numbers about once an hour (which pages and features are used, app and macOS version, kinds of accounts connected, model names, error codes). Messages, replies, files, folder and project names, email addresses and keys are never sent. Turn it off in **Settings → Privacy & security** or with `ai-office telemetry off` (`DO_NOT_TRACK=1` also works); `ai-office telemetry show` shows exactly what was sent. Details: [ai-office-releases](https://github.com/ozgunakin/ai-office-releases#your-data).
+AI Office sends simple anonymous usage numbers about once an hour (which pages and features are used, app and macOS version, kinds of accounts connected, model names, error codes). Messages, replies, files, folder and project names, email addresses and keys are never sent. Turn it off in **Settings → Privacy & security** or with `ai-office telemetry off` (`DO_NOT_TRACK=1` also works); `ai-office telemetry show` shows exactly what was sent. Details: [Usage statistics](https://github.com/ozgunakin/ai-office#usage-statistics).
