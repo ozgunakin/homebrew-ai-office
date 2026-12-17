@@ -1,23 +1,23 @@
 # Homebrew formula for AI Office. Template: the release workflow (.github/workflows/release.yml) fills in
-# 0.6.2 and 07cf0dabf86096bc61a556f126ca60b4557343c960bbe574a23c24cb976f7090 on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
+# 0.7.0 and 4c00219eee77137b598497d9e5632a469a2c4edf9952d0a0594f96ae8a6d8bf8 on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
 class AiOffice < Formula
   desc "One control surface for your AI work: Claude, ChatGPT, Gemini and Kimi sessions in one place"
   homepage "https://github.com/ozgunakin/ai-office"
-  url "https://github.com/ozgunakin/ai-office/releases/download/v0.6.2/ai-office-0.6.2.tar.gz"
-  sha256 "07cf0dabf86096bc61a556f126ca60b4557343c960bbe574a23c24cb976f7090"
+  url "https://github.com/ozgunakin/ai-office/releases/download/v0.7.0/ai-office-0.7.0.tar.gz"
+  sha256 "4c00219eee77137b598497d9e5632a469a2c4edf9952d0a0594f96ae8a6d8bf8"
   license "Apache-2.0"
 
   depends_on :macos
   depends_on "node@22"
 
-  # Paketlerin içindeki hazır programlara (claude, codex…) dokunulmasın
+  # Leave the prebuilt binaries inside the packages (claude, codex…) untouched
   skip_clean "libexec"
 
   def install
     node = Formula["node@22"]
     ENV.prepend_path "PATH", node.opt_bin
-    # Bağımlılıklar burada, bu Mac'in işlemcisine göre iner (sağlayıcıların programları dahil)
-    # (önbellek gizli klasörde: Dir["*"] onu kuruluma almaz)
+    # Dependencies are installed here, for this Mac's CPU (providers' binaries included)
+    # (the cache is in a hidden folder: Dir["*"] does not copy it into the install)
     system "npm", "ci", "--omit=dev", "--no-audit", "--no-fund", "--cache", buildpath/".npm-cache"
     libexec.install Dir["*"]
     (bin/"ai-office").write_env_script libexec/"bin/ai-office",
