@@ -1,10 +1,10 @@
 # Homebrew formula for AI Office. Template: the release workflow (.github/workflows/release.yml) fills in
-# 0.7.0 and 4c00219eee77137b598497d9e5632a469a2c4edf9952d0a0594f96ae8a6d8bf8 on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
+# 0.7.1 and 6e2b11db1e02fd0c0204def3663c6a416678a1d755fd42f83d683f3f082dbb74 on every v* tag and pushes the result to ozgunakin/homebrew-ai-office.
 class AiOffice < Formula
   desc "One control surface for your AI work: Claude, ChatGPT, Gemini and Kimi sessions in one place"
   homepage "https://github.com/ozgunakin/ai-office"
-  url "https://github.com/ozgunakin/ai-office/releases/download/v0.7.0/ai-office-0.7.0.tar.gz"
-  sha256 "4c00219eee77137b598497d9e5632a469a2c4edf9952d0a0594f96ae8a6d8bf8"
+  url "https://github.com/ozgunakin/ai-office/releases/download/v0.7.1/ai-office-0.7.1.tar.gz"
+  sha256 "6e2b11db1e02fd0c0204def3663c6a416678a1d755fd42f83d683f3f082dbb74"
   license "Apache-2.0"
 
   depends_on :macos
