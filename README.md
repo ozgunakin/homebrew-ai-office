@@ -2,11 +2,11 @@
 
 **One control surface for your AI work.** AI Office runs Claude, ChatGPT (Codex), Gemini and Kimi sessions side by side, across several accounts, from your Mac or your phone. Projects, memory, previews and background jobs live in one place, on your own machine.
 
-<a href="https://github.com/ozgunakin/ai-office#what-you-get"><img src="https://raw.githubusercontent.com/ozgunakin/ai-office/main/docs/images/demo.gif" alt="A short tour of AI Office" width="900"></a>
+<a href="https://github.com/ozgunakin/ai-office-releases#what-you-get"><img src="https://raw.githubusercontent.com/ozgunakin/ai-office-releases/main/docs/images/demo.gif" alt="A short tour of AI Office" width="900"></a>
 
 <p align="center"><a href="https://youtu.be/nakh961Ysn4"><b>▶ Watch the 45-second video</b></a></p>
 
-More screenshots and features: [ozgunakin/ai-office](https://github.com/ozgunakin/ai-office#what-you-get).
+More screenshots and features: [ozgunakin/ai-office-releases](https://github.com/ozgunakin/ai-office-releases#what-you-get).
 
 ```bash
 brew install ozgunakin/ai-office/ai-office
@@ -15,7 +15,7 @@ ai-office start
 
 Then open [http://localhost:4320](http://localhost:4320). On your Mac no key is needed.
 
-This repository only holds the Homebrew formula and is updated automatically on every release. Source code, release notes, questions and bug reports: [ozgunakin/ai-office](https://github.com/ozgunakin/ai-office) (open source, Apache 2.0).
+This repository only holds the Homebrew formula and is updated automatically on every release. Release notes, questions and bug reports: [ozgunakin/ai-office-releases](https://github.com/ozgunakin/ai-office-releases).
 
 > **Setting up with an AI assistant?** Give Claude Code, Codex or a similar tool this link and say:
 > *"Install AI Office on this Mac by following the setup guide in this README."*
@@ -145,5 +145,5 @@ Run `ai-office uninstall` first: it also removes shared memory from Claude Code 
 
 AI Office can send anonymous usage counts, **off unless you turn them on** (the welcome guide asks): which pages and features are used, app and macOS version, kinds of accounts connected, model names and error codes. Messages, replies, files, folder and project names, email addresses and keys are never sent.
 
-**Turn it on or off:** **Settings → Privacy & security → Usage statistics**, or `ai-office telemetry on` / `off`. To make sure it can never be turned on, start it with `AI_OFFICE_TELEMETRY=0 ai-office start` (or set `DO_NOT_TRACK=1`). `ai-office telemetry show` shows exactly what was sent. Why we ask and the full list: [Usage statistics](https://github.com/ozgunakin/ai-office#usage-statistics).
+**Turn it on or off:** **Settings → Privacy & security → Usage statistics**, or `ai-office telemetry on` / `off`. To make sure it can never be turned on, start it with `AI_OFFICE_TELEMETRY=0 ai-office start` (or set `DO_NOT_TRACK=1`). `ai-office telemetry show` shows exactly what was sent. Why we ask and the full list: [Usage statistics](https://github.com/ozgunakin/ai-office-releases#usage-statistics).
 
